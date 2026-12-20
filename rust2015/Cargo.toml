@@ -1,0 +1,5 @@
+[package]
+name = "rust2015"
+version = "1.0.0"
+edition = "2015"
+publish = false

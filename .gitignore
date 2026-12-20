@@ -1,0 +1,5 @@
+/target/
+/.idea/
+/validation-summary.csv
+
+/validation-logs/

@@ -1,0 +1,401 @@
+id,lab,edition,feature_stabilized,path,description
+RUST-001,ownership,2015,1.0,rust2015/examples/ownership.rs,Moving a String transfers ownership.
+RUST-002,borrowing,2015,1.0,rust2015/examples/borrowing.rs,Borrow a string without consuming it.
+RUST-003,mutable_borrow,2015,1.0,rust2015/examples/mutable_borrow.rs,Exclusive mutable access.
+RUST-004,lifetimes,2015,1.0,rust2015/examples/lifetimes.rs,Tie a returned borrow to its source.
+RUST-005,traits,2015,1.0,rust2015/examples/traits.rs,Static dispatch through trait bounds.
+RUST-006,iterators,2015,1.11,rust2015/examples/iterators.rs,Compose lazy iterator adapters.
+RUST-007,result,2015,1.0,rust2015/examples/result.rs,Represent recoverable failure explicitly.
+RUST-008,threads,2015,1.0,rust2015/examples/threads.rs,Join a worker thread.
+RUST-009,question_mark,2018,1.13,rust2018/examples/question_mark.rs,Propagate errors with the question-mark operator.
+RUST-010,module_paths,2018,1.31,rust2018/examples/module_paths.rs,Import a local module item.
+RUST-011,async_function,2018,1.39,rust2018/examples/async_function.rs,Construct a future without executing it; an executor is covered later.
+RUST-012,array_iteration,2021,1.53,rust2021/examples/array_iteration.rs,Edition 2021 method syntax consumes arrays by value.
+RUST-013,let_else,2021,1.65,rust2021/examples/let_else.rs,Exit early on a failed pattern.
+RUST-014,scoped_threads,2021,1.63,rust2021/examples/scoped_threads.rs,Scoped threads can borrow local data.
+RUST-015,once_lock,2021,1.70,rust2021/examples/once_lock.rs,Initialize shared storage once.
+RUST-016,let_chains,2024,1.88,rust2024/examples/let_chains.rs,Combine pattern matching and conditions in edition 2024.
+RUST-017,async_closure,2024,1.85,rust2024/examples/async_closure.rs,Construct a future using an async closure.
+RUST-018,raw_identifier,2024,1.30,rust2024/examples/raw_identifier.rs,Use a raw identifier for the reserved gen keyword.
+RUST-019,integer_arithmetic,2015,1.0,rust2015/examples/integer_arithmetic.rs,Integer division truncates toward zero.
+RUST-020,floating_point,2015,1.0,rust2015/examples/floating_point.rs,Floating point comparisons can use a tolerance.
+RUST-021,boolean_logic,2015,1.0,rust2015/examples/boolean_logic.rs,Boolean operators short circuit.
+RUST-022,character_scalar,2015,1.0,rust2015/examples/character_scalar.rs,A char represents a Unicode scalar value.
+RUST-023,tuple_destructure,2015,1.0,rust2015/examples/tuple_destructure.rs,Destructure heterogeneous tuples.
+RUST-024,array_index,2015,1.0,rust2015/examples/array_index.rs,Arrays have fixed length.
+RUST-025,slice_view,2015,1.0,rust2015/examples/slice_view.rs,Slices borrow a contiguous range.
+RUST-026,shadowing,2015,1.0,rust2015/examples/shadowing.rs,Shadowing can change a binding type.
+RUST-027,block_expression,2015,1.0,rust2015/examples/block_expression.rs,A block returns its final expression.
+RUST-028,if_expression,2015,1.0,rust2015/examples/if_expression.rs,Conditional expressions return values.
+RUST-029,loop_value,2015,1.19,rust2015/examples/loop_value.rs,Break can return a value from a loop.
+RUST-030,while_loop,2015,1.0,rust2015/examples/while_loop.rs,While repeats while a condition holds.
+RUST-031,for_range,2015,1.0,rust2015/examples/for_range.rs,A half-open range excludes its end.
+RUST-032,function_pointer,2015,1.0,rust2015/examples/function_pointer.rs,A function pointer can be passed as a value.
+RUST-033,copy_semantics,2015,1.0,rust2015/examples/copy_semantics.rs,Copy types remain usable after assignment.
+RUST-034,clone_semantics,2015,1.0,rust2015/examples/clone_semantics.rs,Clone explicitly duplicates owned data.
+RUST-035,move_parameter,2015,1.0,rust2015/examples/move_parameter.rs,Passing ownership consumes the caller binding.
+RUST-036,return_ownership,2015,1.0,rust2015/examples/return_ownership.rs,A function can return an owned allocation.
+RUST-037,borrowed_slice,2015,1.0,rust2015/examples/borrowed_slice.rs,A borrowed slice avoids copying elements.
+RUST-038,split_mut,2015,1.0,rust2015/examples/split_mut.rs,Disjoint mutable slices can coexist.
+RUST-039,lifetime_struct,2015,1.0,rust2015/examples/lifetime_struct.rs,A struct can hold a borrowed field.
+RUST-040,static_lifetime,2015,1.0,rust2015/examples/static_lifetime.rs,String literals have static lifetime.
+RUST-041,struct_methods,2015,1.0,rust2015/examples/struct_methods.rs,Methods access fields through self.
+RUST-042,associated_function,2015,1.0,rust2015/examples/associated_function.rs,Associated functions need no receiver.
+RUST-043,struct_update,2015,1.0,rust2015/examples/struct_update.rs,Struct update copies remaining Copy fields.
+RUST-044,tuple_struct,2015,1.0,rust2015/examples/tuple_struct.rs,Tuple structs provide distinct named types.
+RUST-045,enum_payload,2015,1.0,rust2015/examples/enum_payload.rs,Enum variants can carry different data.
+RUST-046,match_guard,2015,1.0,rust2015/examples/match_guard.rs,A guard adds a condition to a pattern.
+RUST-047,if_let,2015,1.0,rust2015/examples/if_let.rs,If let handles one pattern concisely.
+RUST-048,while_let,2015,1.0,rust2015/examples/while_let.rs,While let repeats while a pattern matches.
+RUST-049,generic_struct,2015,1.0,rust2015/examples/generic_struct.rs,Generic structs can store different types.
+RUST-050,generic_function,2015,1.0,rust2015/examples/generic_function.rs,Generic functions use trait bounds.
+RUST-051,trait_default,2015,1.0,rust2015/examples/trait_default.rs,Traits can supply default method implementations.
+RUST-052,dynamic_dispatch,2018,1.27,rust2018/examples/dynamic_dispatch.rs,Trait objects support runtime dispatch.
+RUST-053,associated_type,2015,1.0,rust2015/examples/associated_type.rs,Associated types link an output type to an implementation.
+RUST-054,where_clause,2015,1.0,rust2015/examples/where_clause.rs,Where clauses express generic constraints.
+RUST-055,derive_traits,2015,1.0,rust2015/examples/derive_traits.rs,Derive generates standard trait implementations.
+RUST-056,operator_overload,2015,1.0,rust2015/examples/operator_overload.rs,Implement Add for a domain type.
+RUST-057,vector_growth,2015,1.0,rust2015/examples/vector_growth.rs,Vectors grow dynamically.
+RUST-058,hash_map,2015,1.0,rust2015/examples/hash_map.rs,Hash maps associate keys with values.
+RUST-059,hash_set,2015,1.0,rust2015/examples/hash_set.rs,Sets store unique values.
+RUST-060,btree_map,2015,1.0,rust2015/examples/btree_map.rs,BTreeMap iterates keys in sorted order.
+RUST-061,deque,2015,1.0,rust2015/examples/deque.rs,VecDeque supports both ends.
+RUST-062,binary_heap,2015,1.0,rust2015/examples/binary_heap.rs,BinaryHeap returns the largest element first.
+RUST-063,string_utf8,2015,1.0,rust2015/examples/string_utf8.rs,String length counts bytes rather than characters.
+RUST-064,string_builder,2015,1.0,rust2015/examples/string_builder.rs,Push and push_str append text.
+RUST-065,split_text,2015,1.0,rust2015/examples/split_text.rs,Split produces borrowed substrings.
+RUST-066,format_text,2015,1.0,rust2015/examples/format_text.rs,Format creates an owned string.
+RUST-067,iterator_map,2015,1.0,rust2015/examples/iterator_map.rs,Map transforms each item lazily.
+RUST-068,iterator_filter,2015,1.0,rust2015/examples/iterator_filter.rs,Filter retains matching items.
+RUST-069,iterator_fold,2015,1.0,rust2015/examples/iterator_fold.rs,Fold accumulates an explicit state.
+RUST-070,iterator_zip,2015,1.0,rust2015/examples/iterator_zip.rs,Zip stops at the shorter input.
+RUST-071,iterator_enumerate,2015,1.0,rust2015/examples/iterator_enumerate.rs,Enumerate pairs items with indices.
+RUST-072,iterator_find,2015,1.0,rust2015/examples/iterator_find.rs,Find returns the first matching item.
+RUST-073,iterator_chain,2015,1.0,rust2015/examples/iterator_chain.rs,Chain traverses two iterators in order.
+RUST-074,closure_capture,2015,1.0,rust2015/examples/closure_capture.rs,Closures can borrow their environment.
+RUST-075,closure_mutation,2015,1.0,rust2015/examples/closure_mutation.rs,A closure can mutate a captured binding.
+RUST-076,closure_move,2015,1.0,rust2015/examples/closure_move.rs,Move closures take ownership of captures.
+RUST-077,option_map,2015,1.0,rust2015/examples/option_map.rs,Option map transforms only Some.
+RUST-078,option_fallback,2015,1.0,rust2015/examples/option_fallback.rs,Unwrap_or supplies a fallback for None.
+RUST-079,result_map,2015,1.0,rust2015/examples/result_map.rs,Result map preserves errors.
+RUST-080,parse_error,2015,1.0,rust2015/examples/parse_error.rs,Parsing returns a Result.
+RUST-081,checked_arithmetic,2015,1.0,rust2015/examples/checked_arithmetic.rs,Checked arithmetic reports overflow.
+RUST-082,custom_error,2015,1.0,rust2015/examples/custom_error.rs,Domain errors can be represented as enums.
+RUST-083,box_recursive,2015,1.0,rust2015/examples/box_recursive.rs,Box enables recursive types with finite size.
+RUST-084,rc_shared,2015,1.0,rust2015/examples/rc_shared.rs,Rc tracks shared ownership on one thread.
+RUST-085,weak_reference,2015,1.0,rust2015/examples/weak_reference.rs,Weak references do not keep the allocation alive.
+RUST-086,cell_value,2015,1.0,rust2015/examples/cell_value.rs,Cell permits interior mutation of Copy values.
+RUST-087,refcell_borrow,2015,1.0,rust2015/examples/refcell_borrow.rs,RefCell enforces borrowing rules at runtime.
+RUST-088,drop_guard,2015,1.0,rust2015/examples/drop_guard.rs,Drop runs when a value leaves scope.
+RUST-089,arc_shared,2015,1.0,rust2015/examples/arc_shared.rs,Arc supports shared ownership across threads.
+RUST-090,mutex_counter,2015,1.0,rust2015/examples/mutex_counter.rs,Mutex protects shared mutable state.
+RUST-091,channel_message,2015,1.0,rust2015/examples/channel_message.rs,Channels transfer values between threads.
+RUST-092,atomic_counter,2015,1.0,rust2015/examples/atomic_counter.rs,Atomic operations update a shared integer.
+RUST-093,impl_trait,2018,1.26,rust2018/examples/impl_trait.rs,Return-position impl Trait hides a concrete type.
+RUST-094,try_from,2018,1.34,rust2018/examples/try_from.rs,TryFrom expresses fallible conversions.
+RUST-095,const_generics,2018,1.51,rust2018/examples/const_generics.rs,Const generics parameterize array length.
+RUST-096,captured_format,2021,1.58,rust2021/examples/captured_format.rs,Format strings can capture local identifiers.
+RUST-097,black_box,2021,1.66,rust2021/examples/black_box.rs,Black box is an optimization hint useful in benchmarks.
+RUST-098,lazy_lock,2021,1.80,rust2021/examples/lazy_lock.rs,LazyLock initializes a value on first access.
+RUST-099,edition_prelude_future,2024,1.85,rust2024/examples/edition_prelude_future.rs,The 2024 prelude includes Future and IntoFuture.
+RUST-100,edition_prelude_into_future,2024,1.85,rust2024/examples/edition_prelude_into_future.rs,IntoFuture is available without an explicit import in edition 2024.
+RUST-101,option_take,2024,1.0,rust2024/examples/option_take.rs,Take ownership while leaving None.
+RUST-102,option_zip,2024,1.46,rust2024/examples/option_zip.rs,Combine two optional values.
+RUST-103,option_transpose,2024,1.33,rust2024/examples/option_transpose.rs,Move Result outside Option.
+RUST-104,result_transpose,2024,1.33,rust2024/examples/result_transpose.rs,Move Option outside Result.
+RUST-105,result_collect,2024,1.0,rust2024/examples/result_collect.rs,Stop collection at the first parse error.
+RUST-106,option_filter,2024,1.27,rust2024/examples/option_filter.rs,Keep a value only when a predicate holds.
+RUST-107,result_map_err,2024,1.0,rust2024/examples/result_map_err.rs,Translate error types at a boundary.
+RUST-108,option_replace,2024,1.31,rust2024/examples/option_replace.rs,Replace a value and recover its predecessor.
+RUST-109,result_or_else,2024,1.0,rust2024/examples/result_or_else.rs,Recover from an error with an alternative.
+RUST-110,option_flatten,2024,1.40,rust2024/examples/option_flatten.rs,Remove one layer of optionality.
+RUST-111,iterator_scan,2024,1.0,rust2024/examples/iterator_scan.rs,Maintain running state.
+RUST-112,iterator_flat_map,2024,1.0,rust2024/examples/iterator_flat_map.rs,Flatten generated iterators.
+RUST-113,iterator_partition,2024,1.0,rust2024/examples/iterator_partition.rs,Separate values by predicate.
+RUST-114,iterator_peek,2024,1.0,rust2024/examples/iterator_peek.rs,Inspect the next item without consuming it.
+RUST-115,iterator_fuse,2024,1.0,rust2024/examples/iterator_fuse.rs,Guarantee exhaustion remains permanent.
+RUST-116,iterator_step_by,2024,1.28,rust2024/examples/iterator_step_by.rs,Advance in fixed increments.
+RUST-117,iterator_reduce,2024,1.51,rust2024/examples/iterator_reduce.rs,Reduce without an explicit initial value.
+RUST-118,iterator_map_while,2024,1.57,rust2024/examples/iterator_map_while.rs,Stop mapping at the first absent result.
+RUST-119,iterator_intersperse_manual,2024,1.0,rust2024/examples/iterator_intersperse_manual.rs,Insert separators using enumeration.
+RUST-120,iterator_try_fold,2024,1.27,rust2024/examples/iterator_try_fold.rs,Short-circuit a fallible accumulation.
+RUST-121,vec_retain,2024,1.0,rust2024/examples/vec_retain.rs,Filter a vector in place.
+RUST-122,vec_drain,2024,1.6,rust2024/examples/vec_drain.rs,Remove a range and collect removed items.
+RUST-123,vec_splice,2024,1.21,rust2024/examples/vec_splice.rs,Replace a range with new values.
+RUST-124,vec_dedup,2024,1.0,rust2024/examples/vec_dedup.rs,Remove adjacent duplicates.
+RUST-125,vec_split_off,2024,1.0,rust2024/examples/vec_split_off.rs,Split ownership of a vector.
+RUST-126,map_entry,2024,1.0,rust2024/examples/map_entry.rs,Update a count through the entry API.
+RUST-127,set_intersection,2024,1.0,rust2024/examples/set_intersection.rs,Find common set members.
+RUST-128,btree_range,2024,1.17,rust2024/examples/btree_range.rs,Query an ordered key range.
+RUST-129,deque_rotation,2024,1.36,rust2024/examples/deque_rotation.rs,Rotate a double-ended queue.
+RUST-130,heap_reverse,2024,1.19,rust2024/examples/heap_reverse.rs,Build a minimum heap using Reverse.
+RUST-131,slice_windows,2024,1.0,rust2024/examples/slice_windows.rs,Inspect overlapping windows.
+RUST-132,slice_chunks,2024,1.0,rust2024/examples/slice_chunks.rs,Partition into nonoverlapping chunks.
+RUST-133,slice_chunks_exact,2024,1.31,rust2024/examples/slice_chunks_exact.rs,Separate full chunks from a remainder.
+RUST-134,slice_binary_search,2024,1.0,rust2024/examples/slice_binary_search.rs,Search sorted data.
+RUST-135,slice_sort_key,2024,1.7,rust2024/examples/slice_sort_key.rs,Sort records by a derived key.
+RUST-136,slice_rotate,2024,1.26,rust2024/examples/slice_rotate.rs,Rotate elements in place.
+RUST-137,slice_strip_prefix,2024,1.45,rust2024/examples/slice_strip_prefix.rs,Remove a matching slice prefix.
+RUST-138,slice_partition_point,2024,1.52,rust2024/examples/slice_partition_point.rs,Find a boundary in partitioned data.
+RUST-139,slice_copy_within,2024,1.37,rust2024/examples/slice_copy_within.rs,Copy overlapping elements safely.
+RUST-140,array_from_fn,2024,1.63,rust2024/examples/array_from_fn.rs,Construct an array from indices.
+RUST-141,string_split_once,2024,1.52,rust2024/examples/string_split_once.rs,Split a string at the first delimiter.
+RUST-142,string_char_indices,2024,1.0,rust2024/examples/string_char_indices.rs,Distinguish byte offsets from characters.
+RUST-143,string_lines,2024,1.0,rust2024/examples/string_lines.rs,Iterate over logical lines.
+RUST-144,string_parse_radix,2024,1.0,rust2024/examples/string_parse_radix.rs,Parse a hexadecimal integer.
+RUST-145,string_escape,2024,1.0,rust2024/examples/string_escape.rs,Render control characters visibly.
+RUST-146,string_utf16,2024,1.0,rust2024/examples/string_utf16.rs,Encode and decode UTF-16.
+RUST-147,string_cow,2024,1.0,rust2024/examples/string_cow.rs,Clone borrowed text only when mutation is needed.
+RUST-148,string_write,2024,1.0,rust2024/examples/string_write.rs,Append formatted data through fmt::Write.
+RUST-149,string_strip_suffix,2024,1.45,rust2024/examples/string_strip_suffix.rs,Remove a known suffix.
+RUST-150,string_match_indices,2024,1.0,rust2024/examples/string_match_indices.rs,Locate matching substrings.
+RUST-151,mem_take,2024,1.40,rust2024/examples/mem_take.rs,Move out a value and leave its default.
+RUST-152,mem_replace,2024,1.0,rust2024/examples/mem_replace.rs,Replace a borrowed value without cloning.
+RUST-153,mem_swap,2024,1.0,rust2024/examples/mem_swap.rs,Exchange two mutable values.
+RUST-154,rc_make_mut,2024,1.4,rust2024/examples/rc_make_mut.rs,Clone shared data on mutation.
+RUST-155,arc_try_unwrap,2024,1.4,rust2024/examples/arc_try_unwrap.rs,Recover uniquely owned shared data.
+RUST-156,refcell_try_borrow,2024,1.13,rust2024/examples/refcell_try_borrow.rs,Detect conflicting runtime borrows.
+RUST-157,cell_replace,2024,1.17,rust2024/examples/cell_replace.rs,Replace a value through shared access.
+RUST-158,box_leak,2024,1.26,rust2024/examples/box_leak.rs,Demonstrate deliberate lifetime extension with a tiny allocation.
+RUST-159,pin_box,2024,1.33,rust2024/examples/pin_box.rs,Pin an owned value.
+RUST-160,mutex_try_lock,2024,1.0,rust2024/examples/mutex_try_lock.rs,Detect a held mutex without blocking.
+RUST-161,rwlock_read_write,2024,1.0,rust2024/examples/rwlock_read_write.rs,Use shared readers and exclusive writers.
+RUST-162,sync_channel,2024,1.0,rust2024/examples/sync_channel.rs,Use a bounded channel.
+RUST-163,channel_disconnect,2024,1.0,rust2024/examples/channel_disconnect.rs,Detect sender disconnection.
+RUST-164,thread_join_value,2024,1.0,rust2024/examples/thread_join_value.rs,Recover a worker return value.
+RUST-165,atomic_compare_exchange,2024,1.10,rust2024/examples/atomic_compare_exchange.rs,Perform conditional atomic replacement.
+RUST-166,barrier_workers,2024,1.0,rust2024/examples/barrier_workers.rs,Synchronize two participants.
+RUST-167,once_initialization,2024,1.0,rust2024/examples/once_initialization.rs,Execute initialization only once.
+RUST-168,duration_arithmetic,2024,1.0,rust2024/examples/duration_arithmetic.rs,Add time durations without sleeping.
+RUST-169,cursor_read,2024,1.0,rust2024/examples/cursor_read.rs,Read bytes from an in-memory stream.
+RUST-170,cursor_seek,2024,1.0,rust2024/examples/cursor_seek.rs,Reposition an in-memory stream.
+RUST-171,buffered_lines,2024,1.0,rust2024/examples/buffered_lines.rs,Read lines through BufRead.
+RUST-172,path_extension,2024,1.0,rust2024/examples/path_extension.rs,Inspect a path without accessing the filesystem.
+RUST-173,path_join,2024,1.0,rust2024/examples/path_join.rs,Join platform-independent path components.
+RUST-174,ipv4_parse,2024,1.0,rust2024/examples/ipv4_parse.rs,Parse a network address without network access.
+RUST-175,socket_address,2024,1.0,rust2024/examples/socket_address.rs,Parse an address and port.
+RUST-176,integer_bytes,2024,1.32,rust2024/examples/integer_bytes.rs,Round-trip an integer in network byte order.
+RUST-177,integer_saturating,2024,1.0,rust2024/examples/integer_saturating.rs,Clamp arithmetic at the numeric limit.
+RUST-178,integer_wrapping,2024,1.0,rust2024/examples/integer_wrapping.rs,Explicitly wrap arithmetic at the numeric limit.
+RUST-179,integer_overflowing,2024,1.7,rust2024/examples/integer_overflowing.rs,Return both the result and overflow flag.
+RUST-180,nonzero_integer,2024,1.28,rust2024/examples/nonzero_integer.rs,Represent an integer guaranteed nonzero.
+RUST-181,trait_supertrait,2024,1.0,rust2024/examples/trait_supertrait.rs,Require another trait as part of an interface.
+RUST-182,trait_blanket,2024,1.0,rust2024/examples/trait_blanket.rs,Implement a trait for every type satisfying a bound.
+RUST-183,trait_associated_const,2024,1.20,rust2024/examples/trait_associated_const.rs,Associate a constant with an implementation.
+RUST-184,generic_phantom,2024,1.0,rust2024/examples/generic_phantom.rs,Use a marker to distinguish otherwise identical types.
+RUST-185,generic_conversion,2024,1.0,rust2024/examples/generic_conversion.rs,Accept multiple input types through Into.
+RUST-186,lifetime_multiple,2024,1.0,rust2024/examples/lifetime_multiple.rs,Return a borrow tied only to the first argument.
+RUST-187,closure_fn_once,2024,1.0,rust2024/examples/closure_fn_once.rs,Consume a captured value through FnOnce.
+RUST-188,closure_fn_mut,2024,1.0,rust2024/examples/closure_fn_mut.rs,Invoke a stateful closure twice.
+RUST-189,macro_expression,2024,1.0,rust2024/examples/macro_expression.rs,Match expressions in a declarative macro.
+RUST-190,macro_repetition,2024,1.0,rust2024/examples/macro_repetition.rs,Expand repeated expressions into an array.
+RUST-191,macro_hygiene,2024,1.0,rust2024/examples/macro_hygiene.rs,Keep macro-local identifiers separate.
+RUST-192,raw_pointer_read,2024,1.0,rust2024/examples/raw_pointer_read.rs,Read a valid aligned pointer while its referent lives.
+RUST-193,raw_pointer_write,2024,1.0,rust2024/examples/raw_pointer_write.rs,Write through an exclusive raw pointer.
+RUST-194,maybe_uninit_value,2024,1.36,rust2024/examples/maybe_uninit_value.rs,Initialize storage before assuming initialization.
+RUST-195,repr_c_layout,2024,1.0,rust2024/examples/repr_c_layout.rs,Inspect a C-compatible structure layout.
+RUST-196,c_string,2024,1.0,rust2024/examples/c_string.rs,Create a nul-terminated string for FFI.
+RUST-197,async_ready,2024,1.48,rust2024/examples/async_ready.rs,Poll an immediately ready future using a safe no-op waker.
+RUST-198,async_pending,2024,1.48,rust2024/examples/async_pending.rs,Observe a future that never becomes ready.
+RUST-199,builder_pattern,2024,1.0,rust2024/examples/builder_pattern.rs,Build a configured value with chained methods.
+RUST-200,newtype_pattern,2024,1.0,rust2024/examples/newtype_pattern.rs,Use a distinct type to enforce a domain boundary.
+RUST-201,option_zip_extended,2024,unverified,rust2024/examples/option_zip_extended.rs,Combine two optional values.
+RUST-202,option_xor,2024,unverified,rust2024/examples/option_xor.rs,Select exactly one present value.
+RUST-203,option_take_if,2024,unverified,rust2024/examples/option_take_if.rs,Remove a value conditionally.
+RUST-204,option_insert,2024,unverified,rust2024/examples/option_insert.rs,Replace an optional value through a mutable reference.
+RUST-205,option_as_slice,2024,unverified,rust2024/examples/option_as_slice.rs,Treat an optional value as a slice.
+RUST-206,result_transpose_extended,2024,unverified,rust2024/examples/result_transpose_extended.rs,Move optionality outside a result.
+RUST-207,result_inspect,2024,unverified,rust2024/examples/result_inspect.rs,Observe success without changing the result.
+RUST-208,result_inspect_err,2024,unverified,rust2024/examples/result_inspect_err.rs,Observe failure without consuming it.
+RUST-209,result_collect_extended,2024,unverified,rust2024/examples/result_collect_extended.rs,Collect fallible iterator items.
+RUST-210,result_and_then,2024,unverified,rust2024/examples/result_and_then.rs,Chain fallible operations.
+RUST-211,iterator_chain_two,2024,unverified,rust2024/examples/iterator_chain_two.rs,Concatenate two iterators.
+RUST-212,iterator_cycle,2024,unverified,rust2024/examples/iterator_cycle.rs,Repeat a finite sequence.
+RUST-213,iterator_successors,2024,unverified,rust2024/examples/iterator_successors.rs,Generate values from predecessors.
+RUST-214,iterator_from_fn,2024,unverified,rust2024/examples/iterator_from_fn.rs,Generate values from mutable state.
+RUST-215,iterator_unzip,2024,unverified,rust2024/examples/iterator_unzip.rs,Separate paired values.
+RUST-216,iterator_rposition,2024,unverified,rust2024/examples/iterator_rposition.rs,Find the last matching position.
+RUST-217,iterator_double_ended,2024,unverified,rust2024/examples/iterator_double_ended.rs,Consume from both ends.
+RUST-218,iterator_exact_size,2024,unverified,rust2024/examples/iterator_exact_size.rs,Track remaining iterator length.
+RUST-219,iterator_by_ref,2024,unverified,rust2024/examples/iterator_by_ref.rs,Temporarily borrow an iterator.
+RUST-220,iterator_try_for_each,2024,unverified,rust2024/examples/iterator_try_for_each.rs,Stop iteration on the first error.
+RUST-221,vec_retain_mut,2024,unverified,rust2024/examples/vec_retain_mut.rs,Filter and modify vector elements.
+RUST-222,vec_splice_extended,2024,unverified,rust2024/examples/vec_splice_extended.rs,Replace a vector range.
+RUST-223,vec_split_off_extended,2024,unverified,rust2024/examples/vec_split_off_extended.rs,Transfer a vector suffix.
+RUST-224,vec_dedup_by_key,2024,unverified,rust2024/examples/vec_dedup_by_key.rs,Remove adjacent duplicate keys.
+RUST-225,vec_swap_remove,2024,unverified,rust2024/examples/vec_swap_remove.rs,Remove without preserving order.
+RUST-226,map_entry_modify,2024,unverified,rust2024/examples/map_entry_modify.rs,Update an existing map entry.
+RUST-227,map_remove_entry,2024,unverified,rust2024/examples/map_remove_entry.rs,Recover a stored key and value.
+RUST-228,set_intersection_extended,2024,unverified,rust2024/examples/set_intersection_extended.rs,Find shared set elements.
+RUST-229,set_symmetric_difference,2024,unverified,rust2024/examples/set_symmetric_difference.rs,Find elements exclusive to either set.
+RUST-230,btree_pop_first,2024,unverified,rust2024/examples/btree_pop_first.rs,Remove the smallest ordered entry.
+RUST-231,slice_partition_point_extended,2024,unverified,rust2024/examples/slice_partition_point_extended.rs,Find the boundary of a sorted predicate.
+RUST-232,slice_select_nth,2024,unverified,rust2024/examples/slice_select_nth.rs,Partition around an order statistic.
+RUST-233,slice_rotate_left,2024,unverified,rust2024/examples/slice_rotate_left.rs,Rotate elements in place.
+RUST-234,slice_copy_within_extended,2024,unverified,rust2024/examples/slice_copy_within_extended.rs,Copy overlapping ranges.
+RUST-235,slice_strip_prefix_extended,2024,unverified,rust2024/examples/slice_strip_prefix_extended.rs,Remove a matching slice prefix.
+RUST-236,slice_split_inclusive,2024,unverified,rust2024/examples/slice_split_inclusive.rs,Keep delimiters in split segments.
+RUST-237,slice_as_chunks,2024,unverified,rust2024/examples/slice_as_chunks.rs,Borrow fixed-size array chunks.
+RUST-238,slice_get_disjoint,2024,unverified,rust2024/examples/slice_get_disjoint.rs,Borrow disjoint mutable elements.
+RUST-239,array_each_ref,2024,unverified,rust2024/examples/array_each_ref.rs,Borrow every array element.
+RUST-240,array_map,2024,unverified,rust2024/examples/array_map.rs,Transform a fixed-size array.
+RUST-241,string_split_once_extended,2024,unverified,rust2024/examples/string_split_once_extended.rs,Split text at the first delimiter.
+RUST-242,string_char_indices_extended,2024,unverified,rust2024/examples/string_char_indices_extended.rs,Locate Unicode characters by byte offset.
+RUST-243,string_escape_default,2024,unverified,rust2024/examples/string_escape_default.rs,Escape control characters.
+RUST-244,string_utf16_extended,2024,unverified,rust2024/examples/string_utf16_extended.rs,Encode and decode UTF-16.
+RUST-245,string_lossy_utf8,2024,unverified,rust2024/examples/string_lossy_utf8.rs,Replace invalid UTF-8 bytes.
+RUST-246,string_drain,2024,unverified,rust2024/examples/string_drain.rs,Remove a byte-aligned text range.
+RUST-247,string_retain,2024,unverified,rust2024/examples/string_retain.rs,Filter characters in place.
+RUST-248,string_match_indices_extended,2024,unverified,rust2024/examples/string_match_indices_extended.rs,Find all non-overlapping matches.
+RUST-249,string_cow_extended,2024,unverified,rust2024/examples/string_cow_extended.rs,Clone borrowed text only when mutated.
+RUST-250,string_write_extended,2024,unverified,rust2024/examples/string_write_extended.rs,Format into an existing string.
+RUST-251,trait_supertrait_extended,2024,unverified,rust2024/examples/trait_supertrait_extended.rs,Require a capability through a supertrait.
+RUST-252,trait_associated_const_extended,2024,unverified,rust2024/examples/trait_associated_const_extended.rs,Associate a constant with a type.
+RUST-253,trait_generic_parameter,2024,unverified,rust2024/examples/trait_generic_parameter.rs,Implement a trait for different input types.
+RUST-254,trait_fully_qualified,2024,unverified,rust2024/examples/trait_fully_qualified.rs,Disambiguate methods with qualified syntax.
+RUST-255,trait_blanket_extended,2024,unverified,rust2024/examples/trait_blanket_extended.rs,Implement a capability for all displayable types.
+RUST-256,trait_gat,2024,unverified,rust2024/examples/trait_gat.rs,Associate a borrowing type with a lifetime.
+RUST-257,trait_object_collection,2024,unverified,rust2024/examples/trait_object_collection.rs,Store heterogeneous implementations.
+RUST-258,generic_const_buffer,2024,unverified,rust2024/examples/generic_const_buffer.rs,Encode buffer capacity in a type.
+RUST-259,generic_hrtb,2024,unverified,rust2024/examples/generic_hrtb.rs,Accept a callback for any input lifetime.
+RUST-260,lifetime_borrowed_record,2024,unverified,rust2024/examples/lifetime_borrowed_record.rs,Store a borrowed field without allocating.
+RUST-261,mem_take_extended,2024,unverified,rust2024/examples/mem_take_extended.rs,Replace a value with its default.
+RUST-262,mem_replace_extended,2024,unverified,rust2024/examples/mem_replace_extended.rs,Exchange a value without dropping it.
+RUST-263,mem_discriminant,2024,unverified,rust2024/examples/mem_discriminant.rs,Compare enum variants independently of payload.
+RUST-264,rc_make_mut_extended,2024,unverified,rust2024/examples/rc_make_mut_extended.rs,Clone shared data on mutation.
+RUST-265,rc_get_mut,2024,unverified,rust2024/examples/rc_get_mut.rs,Mutate only uniquely owned shared data.
+RUST-266,refcell_try_borrow_extended,2024,unverified,rust2024/examples/refcell_try_borrow_extended.rs,Detect a conflicting borrow without panicking.
+RUST-267,cell_swap,2024,unverified,rust2024/examples/cell_swap.rs,Exchange values through shared references.
+RUST-268,box_into_inner_slice,2024,unverified,rust2024/examples/box_into_inner_slice.rs,Convert a vector into a boxed slice.
+RUST-269,weak_upgrade,2024,unverified,rust2024/examples/weak_upgrade.rs,Observe whether shared ownership still exists.
+RUST-270,pin_box_extended,2024,unverified,rust2024/examples/pin_box_extended.rs,Pin a heap allocation.
+RUST-271,thread_builder,2024,unverified,rust2024/examples/thread_builder.rs,Name a worker thread.
+RUST-272,thread_local_counter,2024,unverified,rust2024/examples/thread_local_counter.rs,Maintain independent per-thread state.
+RUST-273,channel_sync,2024,unverified,rust2024/examples/channel_sync.rs,Use a bounded synchronous channel.
+RUST-274,channel_try_recv,2024,unverified,rust2024/examples/channel_try_recv.rs,Distinguish empty and disconnected channels.
+RUST-275,channel_try_send,2024,unverified,rust2024/examples/channel_try_send.rs,Detect a full bounded channel.
+RUST-276,rwlock_read_write_extended,2024,unverified,rust2024/examples/rwlock_read_write_extended.rs,Separate shared reads from exclusive writes.
+RUST-277,mutex_try_lock_extended,2024,unverified,rust2024/examples/mutex_try_lock_extended.rs,Attempt a nonblocking lock.
+RUST-278,atomic_fetch_update,2024,unverified,rust2024/examples/atomic_fetch_update.rs,Conditionally update an atomic value.
+RUST-279,condvar_predicate,2024,unverified,rust2024/examples/condvar_predicate.rs,Wait for a condition under a mutex.
+RUST-280,thread_park_token,2024,unverified,rust2024/examples/thread_park_token.rs,Deliver an unpark token before parking.
+RUST-281,async_poll_ready,2024,unverified,rust2024/examples/async_poll_ready.rs,Poll a ready future directly.
+RUST-282,async_await_chain,2024,unverified,rust2024/examples/async_await_chain.rs,Await multiple immediately ready futures.
+RUST-283,async_borrow,2024,unverified,rust2024/examples/async_borrow.rs,Borrow data across an await point.
+RUST-284,async_trait_method,2024,unverified,rust2024/examples/async_trait_method.rs,Define an asynchronous trait method.
+RUST-285,macro_optional_comma,2024,unverified,rust2024/examples/macro_optional_comma.rs,Accept an optional trailing comma.
+RUST-286,macro_identifier,2024,unverified,rust2024/examples/macro_identifier.rs,Generate a named function.
+RUST-287,macro_type_fragment,2024,unverified,rust2024/examples/macro_type_fragment.rs,Accept a type fragment.
+RUST-288,macro_token_tree,2024,unverified,rust2024/examples/macro_token_tree.rs,Stringify arbitrary token trees.
+RUST-289,unsafe_raw_read,2024,unverified,rust2024/examples/unsafe_raw_read.rs,Read through a valid raw pointer.
+RUST-290,unsafe_raw_write,2024,unverified,rust2024/examples/unsafe_raw_write.rs,Write through an exclusively derived raw pointer.
+RUST-291,unsafe_slice_from_raw,2024,unverified,rust2024/examples/unsafe_slice_from_raw.rs,Construct a slice from valid raw parts.
+RUST-292,unsafe_nonnull,2024,unverified,rust2024/examples/unsafe_nonnull.rs,Represent a non-null pointer.
+RUST-293,ffi_cstr_bytes,2024,unverified,rust2024/examples/ffi_cstr_bytes.rs,Validate a NUL-terminated byte sequence.
+RUST-294,ffi_c_literal,2024,unverified,rust2024/examples/ffi_c_literal.rs,Use a C string literal.
+RUST-295,pattern_newtype,2024,unverified,rust2024/examples/pattern_newtype.rs,Enforce domain distinctions with a newtype.
+RUST-296,pattern_typestate,2024,unverified,rust2024/examples/pattern_typestate.rs,Encode a state transition in the type system.
+RUST-297,pattern_strategy,2024,unverified,rust2024/examples/pattern_strategy.rs,Inject behavior using a callable.
+RUST-298,pattern_command,2024,unverified,rust2024/examples/pattern_command.rs,Represent operations as enum values.
+RUST-299,pattern_adapter,2024,unverified,rust2024/examples/pattern_adapter.rs,Adapt an existing interface to a trait.
+RUST-300,pattern_dependency_injection,2024,unverified,rust2024/examples/pattern_dependency_injection.rs,Inject a dependency through a trait bound.
+RUST-301,lifetime_struct_method,2024,unverified,rust2024/examples/lifetime_struct_method.rs,Borrow a field independently of the receiver borrow.
+RUST-302,lifetime_split_mut,2024,unverified,rust2024/examples/lifetime_split_mut.rs,Split exclusive borrows into disjoint regions.
+RUST-303,lifetime_cow,2024,unverified,rust2024/examples/lifetime_cow.rs,Clone borrowed data only when mutation is needed.
+RUST-304,lifetime_static_bound,2024,unverified,rust2024/examples/lifetime_static_bound.rs,Move owned data into a static-bound closure.
+RUST-305,lifetime_reborrow,2024,unverified,rust2024/examples/lifetime_reborrow.rs,Reborrow a mutable reference temporarily.
+RUST-306,trait_default_method,2024,unverified,rust2024/examples/trait_default_method.rs,Provide a reusable default trait method.
+RUST-307,trait_operator_add,2024,unverified,rust2024/examples/trait_operator_add.rs,Implement addition for a domain type.
+RUST-308,trait_display,2024,unverified,rust2024/examples/trait_display.rs,Implement user-facing formatting.
+RUST-309,trait_from_str,2024,unverified,rust2024/examples/trait_from_str.rs,Parse a domain type using FromStr.
+RUST-310,trait_dyn_return,2024,unverified,rust2024/examples/trait_dyn_return.rs,Return heterogeneous implementations behind a trait object.
+RUST-311,generic_where_clause,2024,unverified,rust2024/examples/generic_where_clause.rs,Express multiple generic bounds in a where clause.
+RUST-312,generic_const_matrix,2024,unverified,rust2024/examples/generic_const_matrix.rs,Represent matrix dimensions in types.
+RUST-313,generic_into_iterator,2024,unverified,rust2024/examples/generic_into_iterator.rs,Accept collections through IntoIterator.
+RUST-314,generic_unsized,2024,unverified,rust2024/examples/generic_unsized.rs,Accept dynamically sized values by reference.
+RUST-315,generic_associated_output,2024,unverified,rust2024/examples/generic_associated_output.rs,Use an associated output type in a generic function.
+RUST-316,smart_rc_make_mut,2024,unverified,rust2024/examples/smart_rc_make_mut.rs,Clone shared storage on mutation.
+RUST-317,smart_arc_make_mut,2024,unverified,rust2024/examples/smart_arc_make_mut.rs,Use copy-on-write with Arc.
+RUST-318,smart_refcell_try_borrow,2024,unverified,rust2024/examples/smart_refcell_try_borrow.rs,Detect conflicting dynamic borrows without panicking.
+RUST-319,smart_drop_guard,2024,unverified,rust2024/examples/smart_drop_guard.rs,Run cleanup through RAII.
+RUST-320,smart_box_recursive,2024,unverified,rust2024/examples/smart_box_recursive.rs,Represent recursive data using indirection.
+RUST-321,thread_scoped_split,2024,unverified,rust2024/examples/thread_scoped_split.rs,Mutate disjoint slices concurrently using scoped threads.
+RUST-322,thread_named,2024,unverified,rust2024/examples/thread_named.rs,Read the name of a spawned thread.
+RUST-323,thread_channel_iter,2024,unverified,rust2024/examples/thread_channel_iter.rs,Consume a channel until all senders disconnect.
+RUST-324,thread_rwlock,2024,unverified,rust2024/examples/thread_rwlock.rs,Separate shared reads from exclusive writes.
+RUST-325,thread_atomic_swap,2024,unverified,rust2024/examples/thread_atomic_swap.rs,Exchange atomic state and retrieve the old value.
+RUST-326,thread_atomic_counter,2024,unverified,rust2024/examples/thread_atomic_counter.rs,Count events across scoped workers.
+RUST-327,thread_mutex_poison,2024,unverified,rust2024/examples/thread_mutex_poison.rs,Recover a value after a thread panics holding a mutex.
+RUST-328,thread_channel_fan_in,2024,unverified,rust2024/examples/thread_channel_fan_in.rs,Combine messages from multiple producers.
+RUST-329,thread_once_lock,2024,unverified,rust2024/examples/thread_once_lock.rs,Share lazily initialized data across threads.
+RUST-330,thread_send_bound,2024,unverified,rust2024/examples/thread_send_bound.rs,Move a Send value across a thread boundary.
+RUST-331,collection_btree_split,2024,unverified,rust2024/examples/collection_btree_split.rs,Split ordered map at a key
+RUST-332,collection_set_difference,2024,unverified,rust2024/examples/collection_set_difference.rs,Compute set difference
+RUST-333,collection_set_symmetric,2024,unverified,rust2024/examples/collection_set_symmetric.rs,Compute symmetric difference
+RUST-334,collection_heap_peek_mut,2024,unverified,rust2024/examples/collection_heap_peek_mut.rs,Modify heap maximum and restore ordering
+RUST-335,collection_deque_slices,2024,unverified,rust2024/examples/collection_deque_slices.rs,Inspect the two backing slices of a deque
+RUST-336,collection_map_retain,2024,unverified,rust2024/examples/collection_map_retain.rs,Filter map entries in place
+RUST-337,collection_vec_resize_with,2024,unverified,rust2024/examples/collection_vec_resize_with.rs,Generate new elements when growing a vector
+RUST-338,collection_vec_append,2024,unverified,rust2024/examples/collection_vec_append.rs,Transfer elements between vectors
+RUST-339,collection_map_borrowed_key,2024,unverified,rust2024/examples/collection_map_borrowed_key.rs,Look up owned string keys using borrowed strings
+RUST-340,collection_set_replace,2024,unverified,rust2024/examples/collection_set_replace.rs,Replace an equivalent set element
+RUST-341,iter_enumerate_filter,2024,unverified,rust2024/examples/iter_enumerate_filter.rs,Preserve original positions while filtering
+RUST-342,iter_zip_truncate,2024,unverified,rust2024/examples/iter_zip_truncate.rs,Zip stops at the shorter input
+RUST-343,iter_inspect,2024,unverified,rust2024/examples/iter_inspect.rs,Observe elements without changing them
+RUST-344,iter_find_map,2024,unverified,rust2024/examples/iter_find_map.rs,Find the first successful conversion
+RUST-345,iter_min_by_key,2024,unverified,rust2024/examples/iter_min_by_key.rs,Select a minimum using a derived key
+RUST-346,iter_product,2024,unverified,rust2024/examples/iter_product.rs,Multiply iterator elements
+RUST-347,iter_collect_result,2024,unverified,rust2024/examples/iter_collect_result.rs,Short-circuit collection on a parsing error
+RUST-348,iter_windows,2024,unverified,rust2024/examples/iter_windows.rs,Compare overlapping windows
+RUST-349,iter_repeat_with,2024,unverified,rust2024/examples/iter_repeat_with.rs,Generate values lazily with a closure
+RUST-350,iter_flatten_nested,2024,unverified,rust2024/examples/iter_flatten_nested.rs,Flatten nested iterables
+RUST-351,error_custom_display,2024,unverified,rust2024/examples/error_custom_display.rs,Define a domain error implementing Error
+RUST-352,error_question_conversion,2024,unverified,rust2024/examples/error_question_conversion.rs,Propagate converted errors with question mark
+RUST-353,error_option_ok_or_else,2024,unverified,rust2024/examples/error_option_ok_or_else.rs,Construct an error lazily
+RUST-354,error_result_inspect,2024,unverified,rust2024/examples/error_result_inspect.rs,Observe success and failure without changing the result
+RUST-355,error_result_iter,2024,unverified,rust2024/examples/error_result_iter.rs,Iterate over successful result values
+RUST-356,async_poll_fn_state,2024,unverified,rust2024/examples/async_poll_fn_state.rs,Implement a future with explicit polling state
+RUST-357,async_move_capture,2024,unverified,rust2024/examples/async_move_capture.rs,Transfer owned data into a future
+RUST-358,async_result_propagation,2024,unverified,rust2024/examples/async_result_propagation.rs,Propagate errors inside async functions
+RUST-359,async_custom_future,2024,unverified,rust2024/examples/async_custom_future.rs,Implement Future for a custom type
+RUST-360,async_boxed_future,2024,unverified,rust2024/examples/async_boxed_future.rs,Erase a future type behind a pinned box
+RUST-361,macro_match_literals,2024,unverified,rust2024/examples/macro_match_literals.rs,Select macro rules using literal tokens
+RUST-362,macro_generate_function,2024,unverified,rust2024/examples/macro_generate_function.rs,Generate a named function
+RUST-363,macro_statement_block,2024,unverified,rust2024/examples/macro_statement_block.rs,Accept a block fragment
+RUST-364,macro_nested_repetition,2024,unverified,rust2024/examples/macro_nested_repetition.rs,Generate nested arrays using repetitions
+RUST-365,macro_stringify_tokens,2024,unverified,rust2024/examples/macro_stringify_tokens.rs,Convert source tokens to text
+RUST-366,unsafe_pointer_offset,2024,unverified,rust2024/examples/unsafe_pointer_offset.rs,Read an in-bounds raw pointer offset
+RUST-367,unsafe_nonoverlap_copy,2024,unverified,rust2024/examples/unsafe_nonoverlap_copy.rs,Copy between disjoint initialized arrays
+RUST-368,unsafe_maybe_uninit_array,2024,unverified,rust2024/examples/unsafe_maybe_uninit_array.rs,Initialize every element before assuming initialization
+RUST-369,unsafe_box_raw_roundtrip,2024,unverified,rust2024/examples/unsafe_box_raw_roundtrip.rs,Recover ownership exactly once from a raw pointer
+RUST-370,unsafe_pointer_write_replace,2024,unverified,rust2024/examples/unsafe_pointer_write_replace.rs,Replace an initialized value through a raw pointer
+RUST-371,ffi_repr_c_layout,2024,unverified,rust2024/examples/ffi_repr_c_layout.rs,Check C-compatible field layout
+RUST-372,ffi_cstring_nul,2024,unverified,rust2024/examples/ffi_cstring_nul.rs,Reject interior NUL bytes in C strings
+RUST-373,ffi_function_pointer,2024,unverified,rust2024/examples/ffi_function_pointer.rs,Call a function through a C ABI pointer
+RUST-374,ffi_cstr_pointer,2024,unverified,rust2024/examples/ffi_cstr_pointer.rs,Borrow a C string from a live pointer
+RUST-375,ffi_transparent_wrapper,2024,unverified,rust2024/examples/ffi_transparent_wrapper.rs,Use a transparent wrapper with underlying layout
+RUST-376,std_path_components,2024,unverified,rust2024/examples/std_path_components.rs,Inspect platform-independent relative path components
+RUST-377,std_io_read_exact,2024,unverified,rust2024/examples/std_io_read_exact.rs,Read a fixed number of bytes from a cursor
+RUST-378,std_io_write_all,2024,unverified,rust2024/examples/std_io_write_all.rs,Write a complete buffer to an in-memory sink
+RUST-379,std_duration_checked,2024,unverified,rust2024/examples/std_duration_checked.rs,Detect duration subtraction underflow
+RUST-380,std_socket_address,2024,unverified,rust2024/examples/std_socket_address.rs,Parse an IPv6 socket address
+RUST-381,std_char_utf8,2024,unverified,rust2024/examples/std_char_utf8.rs,Encode a Unicode scalar into UTF-8
+RUST-382,std_float_total_order,2024,unverified,rust2024/examples/std_float_total_order.rs,Sort floating-point values with a total order
+RUST-383,std_integer_checked,2024,unverified,rust2024/examples/std_integer_checked.rs,Detect integer overflow explicitly
+RUST-384,std_slice_partition_point,2024,unverified,rust2024/examples/std_slice_partition_point.rs,Find a boundary in a partitioned slice
+RUST-385,std_array_as_chunks,2024,unverified,rust2024/examples/std_array_as_chunks.rs,Split slices into fixed-size array chunks
+RUST-386,pattern_typestate_advanced,2024,unverified,rust2024/examples/pattern_typestate_advanced.rs,Encode state transitions in distinct types
+RUST-387,pattern_strategy_closure,2024,unverified,rust2024/examples/pattern_strategy_closure.rs,Inject a strategy through a closure
+RUST-388,pattern_repository,2024,unverified,rust2024/examples/pattern_repository.rs,Separate storage behind a repository interface
+RUST-389,pattern_observer,2024,unverified,rust2024/examples/pattern_observer.rs,Notify registered callbacks of an event
+RUST-390,pattern_pipeline,2024,unverified,rust2024/examples/pattern_pipeline.rs,Compose transformations into a pipeline
+RUST-391,pattern_transaction,2024,unverified,rust2024/examples/pattern_transaction.rs,Commit a staged update only after validation
+RUST-392,pattern_validated_newtype,2024,unverified,rust2024/examples/pattern_validated_newtype.rs,Enforce an invariant at construction
+RUST-393,pattern_visitor_enum,2024,unverified,rust2024/examples/pattern_visitor_enum.rs,Process variant-specific data through exhaustive matching
+RUST-394,pattern_resource_pool,2024,unverified,rust2024/examples/pattern_resource_pool.rs,Reuse an owned buffer from a simple pool
+RUST-395,pattern_facade,2024,unverified,rust2024/examples/pattern_facade.rs,Expose a small interface over internal operations
+RUST-396,cpp_move_semantics,2024,unverified,rust2024/examples/cpp_move_semantics.rs,Compare ownership transfer with C++ move semantics
+RUST-397,cpp_optional_reference,2024,unverified,rust2024/examples/cpp_optional_reference.rs,Represent a nullable borrowed reference
+RUST-398,cpp_unique_ownership,2024,unverified,rust2024/examples/cpp_unique_ownership.rs,Transfer exclusive heap ownership
+RUST-399,cpp_virtual_dispatch,2024,unverified,rust2024/examples/cpp_virtual_dispatch.rs,Use dynamic dispatch instead of virtual inheritance
+RUST-400,cpp_span_equivalent,2024,unverified,rust2024/examples/cpp_span_equivalent.rs,Pass a non-owning contiguous slice

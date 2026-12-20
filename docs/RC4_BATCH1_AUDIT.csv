@@ -1,0 +1,101 @@
+Lab,File,Change,Review finding,Disposition
+1,rust2015/examples/ownership.rs,Documentation,A compile-fail example of using original would strengthen the negative case.,No executable changes in this pass.
+2,rust2015/examples/borrowing.rs,Documentation and code,Add a non-ASCII input to distinguish bytes from characters.,Targeted additional assertion(s) implemented; further review may be needed.
+3,rust2015/examples/mutable_borrow.rs,Documentation,The scoped mutation demonstrates the intended feature.,No executable changes in this pass.
+4,rust2015/examples/lifetimes.rs,Documentation,Use an owned second argument in a shorter scope to demonstrate the relationship.,No executable changes in this pass.
+5,rust2015/examples/traits.rs,Documentation,Add a second implementing shape to demonstrate generic reuse.,No executable changes in this pass.
+6,rust2015/examples/iterators.rs,Documentation,The pipeline demonstrates composition; individual adapters have separate labs.,No executable changes in this pass.
+7,rust2015/examples/result.rs,Documentation,Test i32::MIN divided by -1 as well as zero.,No executable changes in this pass.
+8,rust2015/examples/threads.rs,Documentation,"The example demonstrates return and join, not parallel speedup.",No executable changes in this pass.
+9,rust2018/examples/question_mark.rs,Documentation,The success and error paths are both exercised.,No executable changes in this pass.
+10,rust2018/examples/module_paths.rs,Documentation,Both relative and crate-root paths are exercised.,No executable changes in this pass.
+11,rust2018/examples/async_function.rs,Documentation,Construction only; later polling labs are required to demonstrate execution.,No executable changes in this pass.
+12,rust2021/examples/array_iteration.rs,Documentation,The typed vector distinguishes owned from borrowed iteration.,No executable changes in this pass.
+13,rust2021/examples/let_else.rs,Documentation,Both parse paths are tested; zero is an application-specific fallback.,No executable changes in this pass.
+14,rust2021/examples/scoped_threads.rs,Documentation,"The example demonstrates borrowing, not a performance benchmark.",No executable changes in this pass.
+15,rust2021/examples/once_lock.rs,Documentation,The sequential test checks reuse; concurrent initialization is not exercised.,No executable changes in this pass.
+16,rust2024/examples/let_chains.rs,Documentation,Add None and below-threshold cases.,No executable changes in this pass.
+17,rust2024/examples/async_closure.rs,Documentation,Add a polling demonstration or cross-reference one.,No executable changes in this pass.
+18,rust2024/examples/raw_identifier.rs,Documentation,The example directly demonstrates keyword escaping.,No executable changes in this pass.
+19,rust2015/examples/integer_arithmetic.rs,Documentation,Existing cases cover all sign combinations and exact division.,No executable changes in this pass.
+20,rust2015/examples/floating_point.rs,Documentation,Do not treat this tolerance as universal.,No executable changes in this pass.
+21,rust2015/examples/boolean_logic.rs,Documentation,Add the true-left case to show the complementary path.,No executable changes in this pass.
+22,rust2015/examples/character_scalar.rs,Documentation,Add ASCII and supplementary-plane scalars.,No executable changes in this pass.
+23,rust2015/examples/tuple_destructure.rs,Documentation,The example is intentionally minimal; owned fields are covered elsewhere.,No executable changes in this pass.
+24,rust2015/examples/array_index.rs,Documentation and code,Add a safe out-of-range lookup and explicit type annotation.,Targeted additional assertion(s) implemented; further review may be needed.
+25,rust2015/examples/slice_view.rs,Documentation,The test demonstrates the half-open range.,No executable changes in this pass.
+26,rust2015/examples/shadowing.rs,Documentation,The literal is known valid; production parsing should handle errors.,No executable changes in this pass.
+27,rust2015/examples/block_expression.rs,Documentation,The test verifies the expression result.,No executable changes in this pass.
+28,rust2015/examples/if_expression.rs,Documentation,Positive and zero are tested; add a negative input if desired.,No executable changes in this pass.
+29,rust2015/examples/loop_value.rs,Documentation,The counter makes termination deterministic.,No executable changes in this pass.
+30,rust2015/examples/while_loop.rs,Documentation,"The example demonstrates a terminating loop, not general convergence.",No executable changes in this pass.
+31,rust2015/examples/for_range.rs,Documentation,The sum distinguishes the exclusive endpoint.,No executable changes in this pass.
+32,rust2015/examples/function_pointer.rs,Documentation,Add a second function to show runtime selection.,No executable changes in this pass.
+33,rust2015/examples/copy_semantics.rs,Documentation,Both bindings are used to demonstrate the distinction from move.,No executable changes in this pass.
+34,rust2015/examples/clone_semantics.rs,Documentation,The two assertions verify independence.,No executable changes in this pass.
+35,rust2015/examples/move_parameter.rs,Documentation,The example intentionally contrasts consuming and borrowing APIs.,No executable changes in this pass.
+36,rust2015/examples/return_ownership.rs,Documentation,The caller verifies the returned contents.,No executable changes in this pass.
+37,rust2015/examples/borrowed_slice.rs,Documentation and code,Add empty and different-length slices to show flexibility.,Targeted additional assertion(s) implemented; further review may be needed.
+38,rust2015/examples/split_mut.rs,Documentation,The resulting array verifies both writes affected distinct positions.,No executable changes in this pass.
+39,rust2015/examples/lifetime_struct.rs,Documentation,A negative lifetime example would strengthen the demonstration.,No executable changes in this pass.
+40,rust2015/examples/static_lifetime.rs,Documentation,"The example illustrates a static reference, not a static variable.",No executable changes in this pass.
+41,rust2015/examples/struct_methods.rs,Documentation,The assertion verifies the state transition.,No executable changes in this pass.
+42,rust2015/examples/associated_function.rs,Documentation,The test verifies both coordinates.,No executable changes in this pass.
+43,rust2015/examples/struct_update.rs,Documentation,Both fields are checked; a non-Copy example would illustrate partial moves.,No executable changes in this pass.
+44,rust2015/examples/tuple_struct.rs,Documentation,The example demonstrates type distinction; compile-fail coverage would strengthen it.,No executable changes in this pass.
+45,rust2015/examples/enum_payload.rs,Documentation,Check both variants; the zero fallback is application-specific.,No executable changes in this pass.
+46,rust2015/examples/match_guard.rs,Documentation,"Existing cases cover negative, zero and positive inputs.",No executable changes in this pass.
+47,rust2015/examples/if_let.rs,Documentation,Existing cases distinguish absence from zero.,No executable changes in this pass.
+48,rust2015/examples/while_let.rs,Documentation and code,Add an empty-stack assertion to verify consumption.,Targeted additional assertion(s) implemented; further review may be needed.
+49,rust2015/examples/generic_struct.rs,Documentation,Both instantiations are exercised.,No executable changes in this pass.
+50,rust2015/examples/generic_function.rs,Documentation,Integer and string cases demonstrate reuse; ties are not tested.,No executable changes in this pass.
+51,rust2015/examples/trait_default.rs,Documentation,Add a second implementer overriding the default.,No executable changes in this pass.
+52,rust2018/examples/dynamic_dispatch.rs,Documentation,Add a second concrete implementation to demonstrate heterogeneous dispatch.,No executable changes in this pass.
+53,rust2015/examples/associated_type.rs,Documentation,A second source with a different output type would illustrate the distinction.,No executable changes in this pass.
+54,rust2015/examples/where_clause.rs,Documentation,Both equality outcomes are tested.,No executable changes in this pass.
+55,rust2015/examples/derive_traits.rs,Documentation,The example tests equality and cloning; Debug output is not directly tested.,No executable changes in this pass.
+56,rust2015/examples/operator_overload.rs,Documentation,The assertion checks the combined distance.,No executable changes in this pass.
+57,rust2015/examples/vector_growth.rs,Documentation,Add an empty pop case; capacity growth is not guaranteed by two pushes.,No executable changes in this pass.
+58,rust2015/examples/hash_map.rs,Documentation and code,Add a missing key and replacement case.,Targeted additional assertion(s) implemented; further review may be needed.
+59,rust2015/examples/hash_set.rs,Documentation,Both insertion outcomes are tested.,No executable changes in this pass.
+60,rust2015/examples/btree_map.rs,Documentation,The collected keys verify ordering.,No executable changes in this pass.
+61,rust2015/examples/deque.rs,Documentation,Both removal directions are checked.,No executable changes in this pass.
+62,rust2015/examples/binary_heap.rs,Documentation and code,Add remaining and empty pops.,Targeted additional assertion(s) implemented; further review may be needed.
+63,rust2015/examples/string_utf8.rs,Documentation,The two assertions distinguish byte and scalar counts.,No executable changes in this pass.
+64,rust2015/examples/string_builder.rs,Documentation,The test verifies both append operations.,No executable changes in this pass.
+65,rust2015/examples/split_text.rs,Documentation,Add empty-field cases if delimiter semantics are important.,No executable changes in this pass.
+66,rust2015/examples/format_text.rs,Documentation,The expected text checks the placeholder substitution.,No executable changes in this pass.
+67,rust2015/examples/iterator_map.rs,Documentation,The output verifies order and transformation.,No executable changes in this pass.
+68,rust2015/examples/iterator_filter.rs,Documentation,The expected vector checks selection and order.,No executable changes in this pass.
+69,rust2015/examples/iterator_fold.rs,Documentation,The final string verifies left-to-right accumulation.,No executable changes in this pass.
+70,rust2015/examples/iterator_zip.rs,Documentation,The output verifies truncation at the shorter input.,No executable changes in this pass.
+71,rust2015/examples/iterator_enumerate.rs,Documentation,Both index and item are verified.,No executable changes in this pass.
+72,rust2015/examples/iterator_find.rs,Documentation and code,Add a no-match case.,Targeted additional assertion(s) implemented; further review may be needed.
+73,rust2015/examples/iterator_chain.rs,Documentation,The output verifies ordering and the gap between ranges.,No executable changes in this pass.
+74,rust2015/examples/closure_capture.rs,Documentation,The example demonstrates read-only capture.,No executable changes in this pass.
+75,rust2015/examples/closure_mutation.rs,Documentation,The final assertion verifies accumulated state after both calls.,No executable changes in this pass.
+76,rust2015/examples/closure_move.rs,Documentation and code,Call twice to illustrate that move capture can still be reusable.,Targeted additional assertion(s) implemented; further review may be needed.
+77,rust2015/examples/option_map.rs,Documentation,Both variants are tested.,No executable changes in this pass.
+78,rust2015/examples/option_fallback.rs,Documentation,Both present and absent cases are tested.,No executable changes in this pass.
+79,rust2015/examples/result_map.rs,Documentation,Both variants are tested.,No executable changes in this pass.
+80,rust2015/examples/parse_error.rs,Documentation and code,Add an out-of-range integer string.,Targeted additional assertion(s) implemented; further review may be needed.
+81,rust2015/examples/checked_arithmetic.rs,Documentation,Both overflow and representable addition are tested.,No executable changes in this pass.
+82,rust2015/examples/custom_error.rs,Documentation and code,Negative and positive cases are tested; zero is a boundary worth adding.,Targeted additional assertion(s) implemented; further review may be needed.
+83,rust2015/examples/box_recursive.rs,Documentation,Add a multi-node and empty-list case.,No executable changes in this pass.
+84,rust2015/examples/rc_shared.rs,Documentation,The count and dereferenced value verify sharing.,No executable changes in this pass.
+85,rust2015/examples/weak_reference.rs,Documentation,Both live and expired states are checked.,No executable changes in this pass.
+86,rust2015/examples/cell_value.rs,Documentation,The read verifies the replacement.,No executable changes in this pass.
+87,rust2015/examples/refcell_borrow.rs,Documentation,The subsequent shared borrow verifies mutation; conflict behaviour is not tested.,No executable changes in this pass.
+88,rust2015/examples/drop_guard.rs,Documentation,Assertions before and after scope exit verify cleanup timing.,No executable changes in this pass.
+89,rust2015/examples/arc_shared.rs,Documentation,Joining verifies the worker read the shared value.,No executable changes in this pass.
+90,rust2015/examples/mutex_counter.rs,Documentation,One worker verifies access; contention is not exercised.,No executable changes in this pass.
+91,rust2015/examples/channel_message.rs,Documentation,The receiver checks delivery and join checks worker completion.,No executable changes in this pass.
+92,rust2015/examples/atomic_counter.rs,Documentation,The load checks the new value; no inter-thread ordering is demonstrated.,No executable changes in this pass.
+93,rust2018/examples/impl_trait.rs,Documentation,The sum verifies the exposed iterator capability.,No executable changes in this pass.
+94,rust2018/examples/try_from.rs,Documentation and code,Add negative and boundary values.,Targeted additional assertion(s) implemented; further review may be needed.
+95,rust2018/examples/const_generics.rs,Documentation and code,Add a different length and an empty array.,Targeted additional assertion(s) implemented; further review may be needed.
+96,rust2021/examples/captured_format.rs,Documentation,The assertion checks the formatted text.,No executable changes in this pass.
+97,rust2021/examples/black_box.rs,Documentation,"The test checks value preservation only, not optimizer behaviour.",No executable changes in this pass.
+98,rust2021/examples/lazy_lock.rs,Documentation,The access checks contents; initialization count and concurrency are not tested.,No executable changes in this pass.
+99,rust2024/examples/edition_prelude_future.rs,Documentation,"This is a name-resolution test, not an async execution test.",No executable changes in this pass.
+100,rust2024/examples/edition_prelude_into_future.rs,Documentation,"This tests prelude method resolution, not polling or a custom conversion.",No executable changes in this pass.
